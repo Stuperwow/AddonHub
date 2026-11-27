@@ -1,0 +1,21 @@
+# Changelog
+
+## 1.5.0
+- Added CraftCooldowns.
+
+## 1.4.0
+- Added ElixirStack.
+
+## 1.3.0
+- Added QuickMacros.
+
+## 1.2.0
+- Added ScrollReader (shown on mages only).
+
+## 1.1.0
+- Added GuildSpamFilter.
+
+## 1.0.0
+- First release: minimap button, `/hub`, keybind and addon-compartment entry.
+- Lists AltMail, AutoBoop, CarrotSwap, PocketTimer, QuestBags, QuickTarget, SleepingBagTimer, TotemSets, WowheadLookup and ZoneNotes, plus supported third-party addons.
+- Quick-action buttons and clickable command lists for each addon.

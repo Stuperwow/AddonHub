@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="ADDONHUB_TOGGLE" header="ADDONHUB" category="ADDONS">
+		AddonHub_Toggle()
+	</Binding>
+</Bindings>
