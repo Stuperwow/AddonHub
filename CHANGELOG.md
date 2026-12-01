@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.0
+- Added LevelLedger.
+
 ## 1.6.1
 - QuickMacros entry: added the warrior `/qm stance` command.
 

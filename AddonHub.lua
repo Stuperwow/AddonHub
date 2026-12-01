@@ -145,6 +145,21 @@ local MINE = {
 		},
 		tips = "In the log: hover a message to see why it was hidden. Not spam puts it back and stops hiding that player.",
 	},
+	{ name = "LevelLedger", blurb = "A ledger of every level: time it took (from /played, kept across logouts), XP and XP per hour, and gold earned and spent by source.",
+		actions = {
+			{ "Open ledger", "/ledger", "Every level, sessions, and other characters" },
+			{ "XP/hr now", "/ledger xp", "This session's XP per hour and time to next level" },
+			{ "This level", "/ledger level", "Time, XP and gold for the level you're on" },
+			{ "Re-sync /played", "/ledger played", "Show /played and refresh the level timer" },
+		},
+		commands = {
+			{ "/ledger", "Open or close the ledger" },
+			{ "/ledger xp", "XP/hr this session and time to next level" },
+			{ "/ledger level", "Current level so far" },
+			{ "/ledger played", "Show /played and re-sync" },
+		},
+		tips = "Click a level for its gold breakdown and quest/kill XP. The button at top right switches characters.",
+	},
 	{ name = "PocketTimer", blurb = "Countdown timers on your screen. Type \"5m Food\" and press Enter; you get an alert when it's done.",
 		actions = {
 			{ "Show / hide", "/timer" }, { "Clear all", "/timer clear" }, { "Lock", "/timer lock", "Lock or unlock moving" },
