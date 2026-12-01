@@ -68,6 +68,24 @@ local MINE = {
 			{ "/carrot debug", "Toggle step-by-step debug messages" },
 		},
 	},
+	{ name = "CCCheck", blurb = "Shows which crowd control works on an NPC - on its tooltip and as icons by your target - flags bosses, and learns which mobs are immune from your own casts.",
+		actions = {
+			{ "Check target", "/cccheck", "List what works on your target in chat" },
+			{ "All classes", "/cccheck all", "Show every class's CC, not just yours" },
+			{ "Icon strip", "/cccheck strip", "Turn the target icons on or off" },
+			{ "Tooltip line", "/cccheck tooltip" },
+			{ "Reset strip", "/cccheck reset" },
+		},
+		commands = {
+			{ "/cccheck", "Check your target" },
+			{ "/cccheck all", "Toggle every class's CC" },
+			{ "/cccheck strip", "Toggle the target icon strip" },
+			{ "/cccheck tooltip", "Toggle the tooltip line" },
+			{ "/cccheck reset", "Move the strip back above the target frame" },
+			{ "/cccheck forget", "Forget learned immunities" },
+		},
+		tips = "Shift-drag the icon strip to move it. Green = should work, blue = seen working, red = boss or seen immune.",
+	},
 	{ name = "CraftCooldowns", blurb = "Tracks crafting cooldowns (Mooncloth, transmutes, Salt Shaker...) on all your characters and pops up when one is ready - on whoever you're playing.",
 		actions = {
 			{ "Overview", "/ccd", "Every character's cooldowns" },
@@ -164,6 +182,7 @@ local MINE = {
 		},
 		commands = {
 			{ "/qm", "Open the macro maker" },
+			{ "/qm stance <spell>", "Warriors: swap to the right stance, then cast" },
 			{ "/qm heal <spell>", "Mouseover / target / self heal macro" },
 			{ "/qm attack <spell>", "Cast + /startattack macro" },
 			{ "/qm mouseattack <spell>", "Mouseover enemy, else target" },
@@ -171,7 +190,7 @@ local MINE = {
 			{ "/qm self <spell>", "Always on yourself" },
 			{ "/qm plain <spell>", "Just /cast" },
 		},
-		tips = "Create & put on cursor saves the macro and picks it up - click an action bar slot to place it.",
+		tips = "Create & put on cursor saves the macro and picks it up - click an action bar slot to place it. Warriors get stance-swap macros and Charge/Intercept, Bash/Pummel combos.",
 	},
 	{ name = "QuickTarget", blurb = "Type a name into a box, then click or keybind to target it, put a raid marker on it, and ping it.",
 		actions = {

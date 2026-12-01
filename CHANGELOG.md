@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.1
+- QuickMacros entry: added the warrior `/qm stance` command.
+
+## 1.6.0
+- Added CCCheck.
+
 ## 1.5.0
 - Added CraftCooldowns.
 
