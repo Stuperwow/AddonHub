@@ -145,11 +145,12 @@ local MINE = {
 		},
 		tips = "In the log: hover a message to see why it was hidden. Not spam puts it back and stops hiding that player.",
 	},
-	{ name = "LevelLedger", blurb = "A ledger of every level, zone and play session: time played (from /played, kept across logouts), XP and XP per hour, kills, quests, deaths, and gold earned and spent by source.",
+	{ name = "LevelLedger", blurb = "A ledger of every level, zone and play session: time played (from /played, kept across logouts), XP and XP per hour, kills, quests, deaths, rep per faction, and gold earned and spent by source.",
 		actions = {
 			{ "Open ledger", "/ledger", "Sortable table with search, level filter and every character" },
 			{ "Zones", "/ledger zones", "Time, XP and gold per zone" },
 			{ "Sessions", "/ledger sessions", "Each play session" },
+			{ "Reputation", "/ledger rep", "Rep gained and rep/hour per faction" },
 			{ "Gold sources", "/ledger gold", "Where your money came from and went" },
 			{ "XP/hr now", "/ledger xp", "This session's XP per hour and time to next level" },
 			{ "This level", "/ledger level", "Time, XP and gold for the level you're on" },
@@ -157,7 +158,7 @@ local MINE = {
 		},
 		commands = {
 			{ "/ledger", "Open or close the ledger" },
-			{ "/ledger levels | zones | sessions | gold", "Open straight to a view" },
+			{ "/ledger levels | zones | sessions | rep | gold", "Open straight to a view" },
 			{ "/ledger xp", "XP/hr this session and time to next level" },
 			{ "/ledger level", "Current level so far" },
 			{ "/ledger played", "Show /played and re-sync" },

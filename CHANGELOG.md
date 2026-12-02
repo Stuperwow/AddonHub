@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.2
+- LevelLedger entry: Reputation view.
+
 ## 1.7.1
 - LevelLedger entry: new Zones, Sessions and Gold sources views.
 
