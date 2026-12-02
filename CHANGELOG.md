@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.1
+- LevelLedger entry: new Zones, Sessions and Gold sources views.
+
 ## 1.7.0
 - Added LevelLedger.
 
