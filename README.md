@@ -11,7 +11,7 @@ A World of Warcraft Forever addon that puts all your addons in one window, so yo
 
 ## What's in it
 
-The left side lists your addons. **My addons** comes first: AltMail, AutoBoop, CarrotSwap, CCCheck, CraftCooldowns, ElixirStack, GuildSpamFilter, LevelLedger, PocketTimer, QuestBags, QuickMacros, QuickTarget, ScrollReader (mages only), SleepingBagTimer, TotemSets (shamans only), WowheadLookup and ZoneNotes. Below that, **Other addons** lists the third-party addons you have installed, such as Questie, AtlasLoot, Auctionator, TomTom, Leatrix, BugSack and DungeonJournal.
+The left side lists your addons. **My addons** comes first: AltMail, AutoBoop, CarrotSwap, CCCheck, CraftCooldowns, ElixirStack, GuildSpamFilter, LevelLedger, PocketTimer, QuestBags, QuickMacros, QuickTarget, ScrollReader (mages only), SleepingBagTimer, StuperCheck, TotemSets (shamans only), WowheadLookup and ZoneNotes. Below that, **Other addons** lists the third-party addons you have installed, such as Questie, AtlasLoot, Auctionator, TomTom, Leatrix, BugSack and DungeonJournal.
 
 Only addons that are actually loaded show up. Click one to see:
 - **What it does**, plus its version.

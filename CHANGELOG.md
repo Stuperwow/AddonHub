@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8.0
+- Added StuperCheck.
+
 ## 1.7.2
 - LevelLedger entry: Reputation view.
 
