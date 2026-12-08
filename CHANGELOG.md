@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8.1
+- StuperCheck entry: Last AH scan button and new commands.
+
 ## 1.8.0
 - Added StuperCheck.
 

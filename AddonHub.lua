@@ -263,18 +263,22 @@ local MINE = {
 	{ name = "StuperCheck", blurb = "Price checks from your Auctionator scans. Type !SC <item> in guild, party, raid or a whisper to post the price there, or /sc <item> to check privately.",
 		actions = {
 			{ "Price check...", "/sc <item>", "Type an item name (or shift-click a link) to check its price privately" },
+			{ "Last AH scan", "/sc scan", "When you last ran a full auction house scan" },
 			{ "Settings", "/sc", "Show help and the current settings" },
 			{ "Index status", "/sc status", "How many scanned items are indexed by name" },
 		},
 		commands = {
 			{ "!SC <item>", "In guild, party, raid or a whisper: posts the price there" },
 			{ "/sc <item>", "Private price check" },
+			{ "!SC scan  /  /sc scan", "When the AH was last fully scanned" },
+			{ "/sc stale <hours>", "When prices count as out of date (default 24)" },
+			{ "/sc scaninfo always|stale|off", "Show the last-scan note on answers" },
 			{ "/sc others", "Toggle answering other people's !SC" },
 			{ "/sc private", "Toggle private mode (answers only shown to you)" },
 			{ "/sc on | off", "Turn !SC in chat on or off" },
 			{ "/sc reindex", "Rebuild the item name index" },
 		},
-		tips = "Works with partial names, item links and random-enchant gear (\"Forest Buckler of the Bear\"). Needs Auctionator.",
+		tips = "Answers include an item link and when the AH was last scanned. Works with partial names, item links and random-enchant gear (\"Forest Buckler of the Bear\"). Needs Auctionator.",
 	},
 	{ name = "TotemSets", class = "SHAMAN", blurb = "Shows all three totem sets at once. Left-click to drop, right-click a totem to swap it.",
 		actions = {
