@@ -2,7 +2,7 @@
 ## Title: AddonHub
 ## Notes: One window for all your addons: what each does, quick-action buttons, and every slash command. Minimap button or /hub.
 ## Author: Tim
-## Version: 1.8.1
+## Version: 1.8.2
 ## SavedVariables: AddonHubDB
 ## IconTexture: Interface\AddOns\AddonHub\AddonHub.tga
 ## AddonCompartmentFunc: AddonHub_OnAddonCompartmentClick

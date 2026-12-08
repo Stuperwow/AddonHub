@@ -260,7 +260,7 @@ local MINE = {
 		},
 		tips = "Click the icon to use your sleeping bag.",
 	},
-	{ name = "StuperCheck", blurb = "Price checks from your Auctionator scans. Type !SC <item> in guild, party, raid or a whisper to post the price there, or /sc <item> to check privately.",
+	{ name = "StuperCheck", blurb = "Price checks from your Auctionator scans. Type !SC or !PC <item> in guild, party, raid or a whisper to post the price there, or /sc <item> to check privately.",
 		actions = {
 			{ "Price check...", "/sc <item>", "Type an item name (or shift-click a link) to check its price privately" },
 			{ "Last AH scan", "/sc scan", "When you last ran a full auction house scan" },
@@ -268,7 +268,7 @@ local MINE = {
 			{ "Index status", "/sc status", "How many scanned items are indexed by name" },
 		},
 		commands = {
-			{ "!SC <item>", "In guild, party, raid or a whisper: posts the price there" },
+			{ "!SC <item>  or  !PC <item>", "In guild, party, raid or a whisper: posts the price there" },
 			{ "/sc <item>", "Private price check" },
 			{ "!SC scan  /  /sc scan", "When the AH was last fully scanned" },
 			{ "/sc stale <hours>", "When prices count as out of date (default 24)" },

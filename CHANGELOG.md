@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.8.2
+- StuperCheck entry: !PC works too.
+
 ## 1.8.1
 - StuperCheck entry: Last AH scan button and new commands.
 
